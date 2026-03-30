@@ -5,6 +5,7 @@ import ThreePage from './components/threejs';
 import Shadcn from './pages/shadcn';
 import { Stock } from './pages/stock';
 import Tour from './components/Tour';
+import NewPage from './pages/newpage';
 
 const router = createHashRouter([
   {
@@ -26,6 +27,10 @@ const router = createHashRouter([
   {
     path: 'tour',
     element: <Tour />,
+  },
+  {
+    path: 'new-page',
+    element: <NewPage />,
   },
 ]);
 

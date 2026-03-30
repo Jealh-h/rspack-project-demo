@@ -39,18 +39,18 @@ export default defineConfig({
                     refresh: isDev,
                   },
                 },
-                // experimental: {
-                //   plugins: isCoverage
-                //     ? [
-                //         [
-                //           'babel-plugin-istanbul',
-                //           {
-                //             include: ['src/**/*.{js,jsx,ts,tsx}'],
-                //           },
-                //         ],
-                //       ]
-                //     : [],
-                // },
+                experimental: {
+                  plugins: isCoverage
+                    ? [
+                        [
+                          'babel-plugin-istanbul',
+                          {
+                            include: ['src/**/*.{js,jsx,ts,tsx}'],
+                          },
+                        ],
+                      ]
+                    : [],
+                },
               },
               env: { targets },
             },
